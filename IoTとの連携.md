@@ -10,10 +10,38 @@
     1. チャット用のrtbのpushをトリガーにする
     1. チャット送信の判定フラグを見て、チャットのrtbへ植物のメッセージをpush
 
-## iotからのデータの送信形式
-？？？
+## IoTからのデータの送信形式
+下記のデータはIoTデバイス（Raspberry Pi）からリクエストされる内容を表している  
+マイコンと各種センサー+鉢から成る複数の栽培キットを束ねるラズパイがいて、それらをまとめたリクエストがサーバに飛んでくることを想定している
+```json
+{
+  "raspi_device_id": 123456789, # ラズパイの個体識別ID
+  "user_id": 123456789,
+  "data": [
+    {
+      "psoc6_device_id": 123456789, # マイコンの個体識別ID
+      "cultivation_id": 123456789, # 栽培中の植物のID
+      "humidity": 67.2,
+      "temperature": 24.3,
+      "illuminance": 500,
+      "soil_moisture": 70.5,
+      "pressure": 101300
+    },
+    {
+      "psoc6_device_id": 123456789,
+      "cultivation_id": 123456789,
+      "humidity": 67.2,
+      "temperature": 24.3,
+      "illuminance": 500,
+      "soil_moisture": 70.5,
+      "pressure": 101300
+    },
+    ...
+  ]
+}
+```
 
-## iotの認証
+## IoTの認証
 ？？？
 
 ## mysqlに必要なテーブル・データ
