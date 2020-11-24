@@ -21,11 +21,11 @@
     {
       "psoc6_device_id": 123456789, # マイコンの個体識別ID
       "cultivation_id": 123456789, # 栽培中の植物のID
-      "humidity": 67.2,
-      "temperature": 24.3,
-      "illuminance": 500,
-      "soil_moisture": 70.5,
-      "pressure": 101300
+      "humidity": 67.2, # 湿度
+      "temperature": 24.3, # 気温
+      "illuminance": 500, # 照度
+      "soil_moisture": 70.5, # 土壌湿度
+      "pressure": 101300 # 気圧
     },
     {
       "psoc6_device_id": 123456789,
